@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- V+ -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M12,2 L12,5"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M11,3 L13,3"/>
+    <!-- Resistor -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M12,5 L12,8 L13,9 L11,11 L13,13 L11,15 L12,16 L12,18"/>
+    <!-- LED Anode -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M12,18 L12,19"/>
+    <!-- LED Symbol -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M9,19 L15,19"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M9,17 L15,20 L9,23 z"/>
+    <!-- LED Cathode & Ground -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M12,23 L12,25"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M10,25 L14,25"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M11,26 L13,26"/>
+</vector>

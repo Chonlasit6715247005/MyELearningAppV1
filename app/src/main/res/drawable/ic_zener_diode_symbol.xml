@@ -1,0 +1,22 @@
+<!-- โค้ดนี้จะใช้สร้างไฟล์ ic_zener_diode_symbol.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:pathData="M4,12 L9,12"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:pathData="M15,12 L20,12"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:pathData="M15,6 L15.5,7 L15,8 L15.5,9 L15,10 L15.5,11 L15,12 L15.5,13 L15,14 L15.5,15 L15,16 L15.5,17 L15,18"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,7 L15,12 L9,17 z"/>
+</vector>

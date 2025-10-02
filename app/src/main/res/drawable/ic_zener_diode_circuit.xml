@@ -1,0 +1,27 @@
+<!-- โค้ดนี้จะใช้สร้างไฟล์ ic_zener_diode_circuit.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Vin -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M4,12 L10,12"/>
+    <!-- Series Resistor -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M10,12 L14,12 L15,11 L17,13 L19,11 L21,13 L22,12 L26,12"/>
+    <!-- Node -->
+    <path android:fillColor="#FFFFFF" android:pathData="M26,11.5 A 0.5,0.5 0 1,1 26,12.5 A 0.5,0.5 0 1,1 26,11.5"/>
+    <!-- Vout -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M26,12 L40,12"/>
+    <!-- Zener Diode -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M26,12 L26,20"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M23,20 L29,20"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M29,22 L23,25 L29,28 z"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M23,21 L22.5,22 L23,23"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M26,28 L26,36"/>
+    <!-- Ground Line -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M4,36 L40,36"/>
+    <!-- Ground Symbol -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M26,36 L26,38"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M24,38 L28,38"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.5" android:pathData="M25,39 L27,39"/>
+</vector>
